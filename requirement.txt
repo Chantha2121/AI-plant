@@ -1,0 +1,10 @@
+fastapi
+torch>=2.0.0
+torchvision>=0.15.0
+onnx>=1.14.0
+onnxruntime>=1.15.0
+timm>=0.9.0
+albumentations>=1.3.0
+opencv-python>=4.5.0
+Pillow>=8.0.0
+numpy>=1.21.0
